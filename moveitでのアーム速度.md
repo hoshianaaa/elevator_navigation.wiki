@@ -1,1 +1,1 @@
-Welcome to the elevator_navigation wiki!
+trajectory_execution.launch.xml内のallowed_start_toleraceを上げると少し早くなる
